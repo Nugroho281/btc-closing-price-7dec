@@ -11,10 +11,14 @@ $25 short as sellers defend the intraday peak.
 
 import os
 
+DEC6_HIGH = 47_314  # December 6 intraday high being retested
+SHORTFALL = 25  # sellers defend the peak, so the close stalls this far short
+CALL = DEC6_HIGH - SHORTFALL  # 47,289
+
 ENTRY = (
-    "Bitcoin closes at $47,289 as buyers retest the $47,314 December 6 high "
-    "on follow-through from the 7.04% rebound, stalling $25 short as sellers "
-    "defend the intraday peak."
+    f"Bitcoin closes at ${CALL:,} as buyers retest the ${DEC6_HIGH:,} "
+    "December 6 high on follow-through from the 7.04% rebound, stalling "
+    f"${SHORTFALL:,} short as sellers defend the intraday peak."
 )
 
 
